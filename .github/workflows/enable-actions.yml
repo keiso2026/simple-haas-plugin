@@ -1,7 +1,0 @@
-name: Enable Actions
-on: [push]
-jobs:
-  enable:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo enabled
