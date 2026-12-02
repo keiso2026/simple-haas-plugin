@@ -110,3 +110,11 @@ xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Simple Haas.
 ## 修正履歴
 
 ### v1.0.0（2026-11-30）初版
+
+## ライセンス
+
+Copyright (C) 2026 keiso
+
+このプロジェクトはフリーソフトウェアです。GNU Affero General Public License v3.0（AGPL-3.0）の条件のもとで利用できます。全文は同梱の LICENSE ファイルをご覧ください。
+
+フレームワークには JUCE 8 を使用しており、JUCE の AGPLv3 オープンソースライセンスのもとで利用しています。
